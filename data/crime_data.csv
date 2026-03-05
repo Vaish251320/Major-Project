@@ -1,0 +1,244 @@
+State,City,Year,Month,Crime_Type,Crime_Count,Latitude,Longitude
+Maharashtra,Mumbai,2024,January,General Crime,53,19.076,72.8777
+Maharashtra,Mumbai,2024,February,General Crime,46,19.076,72.8777
+Maharashtra,Mumbai,2024,March,General Crime,56,19.076,72.8777
+Maharashtra,Mumbai,2024,April,General Crime,59,19.076,72.8777
+Maharashtra,Mumbai,2024,May,General Crime,65,19.076,72.8777
+Maharashtra,Mumbai,2024,June,General Crime,62,19.076,72.8777
+Maharashtra,Mumbai,2024,July,General Crime,62,19.076,72.8777
+Maharashtra,Mumbai,2024,August,General Crime,59,19.076,72.8777
+Maharashtra,Mumbai,2024,September,General Crime,57,19.076,72.8777
+Maharashtra,Pune,2024,January,General Crime,28,18.5204,73.8567
+Maharashtra,Pune,2024,February,General Crime,36,18.5204,73.8567
+Maharashtra,Pune,2024,March,General Crime,42,18.5204,73.8567
+Maharashtra,Pune,2024,April,General Crime,34,18.5204,73.8567
+Maharashtra,Pune,2024,May,General Crime,36,18.5204,73.8567
+Maharashtra,Pune,2024,June,General Crime,50,18.5204,73.8567
+Maharashtra,Pune,2024,July,General Crime,46,18.5204,73.8567
+Maharashtra,Pune,2024,August,General Crime,37,18.5204,73.8567
+Maharashtra,Pune,2024,September,General Crime,31,18.5204,73.8567
+Maharashtra,Nagpur,2024,January,General Crime,27,21.1458,79.0882
+Maharashtra,Nagpur,2024,February,General Crime,37,21.1458,79.0882
+Maharashtra,Nagpur,2024,March,General Crime,35,21.1458,79.0882
+Maharashtra,Nagpur,2024,April,General Crime,32,21.1458,79.0882
+Maharashtra,Nagpur,2024,May,General Crime,42,21.1458,79.0882
+Maharashtra,Nagpur,2024,June,General Crime,44,21.1458,79.0882
+Maharashtra,Nagpur,2024,July,General Crime,48,21.1458,79.0882
+Maharashtra,Nagpur,2024,August,General Crime,37,21.1458,79.0882
+Maharashtra,Nagpur,2024,September,General Crime,36,21.1458,79.0882
+Karnataka,Bengaluru,2024,January,General Crime,50,12.9716,77.5946
+Karnataka,Bengaluru,2024,February,General Crime,50,12.9716,77.5946
+Karnataka,Bengaluru,2024,March,General Crime,60,12.9716,77.5946
+Karnataka,Bengaluru,2024,April,General Crime,56,12.9716,77.5946
+Karnataka,Bengaluru,2024,May,General Crime,63,12.9716,77.5946
+Karnataka,Bengaluru,2024,June,General Crime,64,12.9716,77.5946
+Karnataka,Bengaluru,2024,July,General Crime,69,12.9716,77.5946
+Karnataka,Bengaluru,2024,August,General Crime,56,12.9716,77.5946
+Karnataka,Bengaluru,2024,September,General Crime,60,12.9716,77.5946
+Karnataka,Mysuru,2024,January,General Crime,29,12.2958,76.6394
+Karnataka,Mysuru,2024,February,General Crime,28,12.2958,76.6394
+Karnataka,Mysuru,2024,March,General Crime,37,12.2958,76.6394
+Karnataka,Mysuru,2024,April,General Crime,44,12.2958,76.6394
+Karnataka,Mysuru,2024,May,General Crime,39,12.2958,76.6394
+Karnataka,Mysuru,2024,June,General Crime,49,12.2958,76.6394
+Karnataka,Mysuru,2024,July,General Crime,48,12.2958,76.6394
+Karnataka,Mysuru,2024,August,General Crime,38,12.2958,76.6394
+Karnataka,Mysuru,2024,September,General Crime,30,12.2958,76.6394
+Karnataka,Mangalore,2024,January,General Crime,33,12.9141,74.856
+Karnataka,Mangalore,2024,February,General Crime,26,12.9141,74.856
+Karnataka,Mangalore,2024,March,General Crime,33,12.9141,74.856
+Karnataka,Mangalore,2024,April,General Crime,34,12.9141,74.856
+Karnataka,Mangalore,2024,May,General Crime,39,12.9141,74.856
+Karnataka,Mangalore,2024,June,General Crime,46,12.9141,74.856
+Karnataka,Mangalore,2024,July,General Crime,47,12.9141,74.856
+Karnataka,Mangalore,2024,August,General Crime,37,12.9141,74.856
+Karnataka,Mangalore,2024,September,General Crime,42,12.9141,74.856
+Tamil Nadu,Chennai,2024,January,General Crime,47,13.0827,80.2707
+Tamil Nadu,Chennai,2024,February,General Crime,51,13.0827,80.2707
+Tamil Nadu,Chennai,2024,March,General Crime,60,13.0827,80.2707
+Tamil Nadu,Chennai,2024,April,General Crime,60,13.0827,80.2707
+Tamil Nadu,Chennai,2024,May,General Crime,63,13.0827,80.2707
+Tamil Nadu,Chennai,2024,June,General Crime,68,13.0827,80.2707
+Tamil Nadu,Chennai,2024,July,General Crime,66,13.0827,80.2707
+Tamil Nadu,Chennai,2024,August,General Crime,53,13.0827,80.2707
+Tamil Nadu,Chennai,2024,September,General Crime,60,13.0827,80.2707
+Tamil Nadu,Coimbatore,2024,January,General Crime,33,11.0168,76.9558
+Tamil Nadu,Coimbatore,2024,February,General Crime,31,11.0168,76.9558
+Tamil Nadu,Coimbatore,2024,March,General Crime,38,11.0168,76.9558
+Tamil Nadu,Coimbatore,2024,April,General Crime,34,11.0168,76.9558
+Tamil Nadu,Coimbatore,2024,May,General Crime,39,11.0168,76.9558
+Tamil Nadu,Coimbatore,2024,June,General Crime,48,11.0168,76.9558
+Tamil Nadu,Coimbatore,2024,July,General Crime,42,11.0168,76.9558
+Tamil Nadu,Coimbatore,2024,August,General Crime,32,11.0168,76.9558
+Tamil Nadu,Coimbatore,2024,September,General Crime,30,11.0168,76.9558
+Tamil Nadu,Madurai,2024,January,General Crime,31,9.9252,78.1198
+Tamil Nadu,Madurai,2024,February,General Crime,30,9.9252,78.1198
+Tamil Nadu,Madurai,2024,March,General Crime,39,9.9252,78.1198
+Tamil Nadu,Madurai,2024,April,General Crime,42,9.9252,78.1198
+Tamil Nadu,Madurai,2024,May,General Crime,37,9.9252,78.1198
+Tamil Nadu,Madurai,2024,June,General Crime,50,9.9252,78.1198
+Tamil Nadu,Madurai,2024,July,General Crime,40,9.9252,78.1198
+Tamil Nadu,Madurai,2024,August,General Crime,34,9.9252,78.1198
+Tamil Nadu,Madurai,2024,September,General Crime,36,9.9252,78.1198
+Delhi,New Delhi,2024,January,General Crime,53,28.6139,77.209
+Delhi,New Delhi,2024,February,General Crime,51,28.6139,77.209
+Delhi,New Delhi,2024,March,General Crime,59,28.6139,77.209
+Delhi,New Delhi,2024,April,General Crime,54,28.6139,77.209
+Delhi,New Delhi,2024,May,General Crime,57,28.6139,77.209
+Delhi,New Delhi,2024,June,General Crime,74,28.6139,77.209
+Delhi,New Delhi,2024,July,General Crime,71,28.6139,77.209
+Delhi,New Delhi,2024,August,General Crime,53,28.6139,77.209
+Delhi,New Delhi,2024,September,General Crime,57,28.6139,77.209
+Uttar Pradesh,Lucknow,2024,January,General Crime,26,26.8467,80.9462
+Uttar Pradesh,Lucknow,2024,February,General Crime,38,26.8467,80.9462
+Uttar Pradesh,Lucknow,2024,March,General Crime,33,26.8467,80.9462
+Uttar Pradesh,Lucknow,2024,April,General Crime,37,26.8467,80.9462
+Uttar Pradesh,Lucknow,2024,May,General Crime,42,26.8467,80.9462
+Uttar Pradesh,Lucknow,2024,June,General Crime,48,26.8467,80.9462
+Uttar Pradesh,Lucknow,2024,July,General Crime,46,26.8467,80.9462
+Uttar Pradesh,Lucknow,2024,August,General Crime,35,26.8467,80.9462
+Uttar Pradesh,Lucknow,2024,September,General Crime,40,26.8467,80.9462
+Uttar Pradesh,Kanpur,2024,January,General Crime,28,26.4499,80.3319
+Uttar Pradesh,Kanpur,2024,February,General Crime,28,26.4499,80.3319
+Uttar Pradesh,Kanpur,2024,March,General Crime,39,26.4499,80.3319
+Uttar Pradesh,Kanpur,2024,April,General Crime,40,26.4499,80.3319
+Uttar Pradesh,Kanpur,2024,May,General Crime,38,26.4499,80.3319
+Uttar Pradesh,Kanpur,2024,June,General Crime,43,26.4499,80.3319
+Uttar Pradesh,Kanpur,2024,July,General Crime,43,26.4499,80.3319
+Uttar Pradesh,Kanpur,2024,August,General Crime,39,26.4499,80.3319
+Uttar Pradesh,Kanpur,2024,September,General Crime,34,26.4499,80.3319
+Uttar Pradesh,Varanasi,2024,January,General Crime,26,25.3176,82.9739
+Uttar Pradesh,Varanasi,2024,February,General Crime,36,25.3176,82.9739
+Uttar Pradesh,Varanasi,2024,March,General Crime,40,25.3176,82.9739
+Uttar Pradesh,Varanasi,2024,April,General Crime,34,25.3176,82.9739
+Uttar Pradesh,Varanasi,2024,May,General Crime,48,25.3176,82.9739
+Uttar Pradesh,Varanasi,2024,June,General Crime,44,25.3176,82.9739
+Uttar Pradesh,Varanasi,2024,July,General Crime,46,25.3176,82.9739
+Uttar Pradesh,Varanasi,2024,August,General Crime,44,25.3176,82.9739
+Uttar Pradesh,Varanasi,2024,September,General Crime,35,25.3176,82.9739
+Telangana,Hyderabad,2024,January,General Crime,49,17.385,78.4867
+Telangana,Hyderabad,2024,February,General Crime,52,17.385,78.4867
+Telangana,Hyderabad,2024,March,General Crime,53,17.385,78.4867
+Telangana,Hyderabad,2024,April,General Crime,52,17.385,78.4867
+Telangana,Hyderabad,2024,May,General Crime,64,17.385,78.4867
+Telangana,Hyderabad,2024,June,General Crime,73,17.385,78.4867
+Telangana,Hyderabad,2024,July,General Crime,59,17.385,78.4867
+Telangana,Hyderabad,2024,August,General Crime,57,17.385,78.4867
+Telangana,Hyderabad,2024,September,General Crime,55,17.385,78.4867
+Telangana,Warangal,2024,January,General Crime,27,17.9689,79.5941
+Telangana,Warangal,2024,February,General Crime,27,17.9689,79.5941
+Telangana,Warangal,2024,March,General Crime,34,17.9689,79.5941
+Telangana,Warangal,2024,April,General Crime,39,17.9689,79.5941
+Telangana,Warangal,2024,May,General Crime,42,17.9689,79.5941
+Telangana,Warangal,2024,June,General Crime,51,17.9689,79.5941
+Telangana,Warangal,2024,July,General Crime,41,17.9689,79.5941
+Telangana,Warangal,2024,August,General Crime,38,17.9689,79.5941
+Telangana,Warangal,2024,September,General Crime,37,17.9689,79.5941
+Telangana,Nizamabad,2024,January,General Crime,34,18.6724,78.0941
+Telangana,Nizamabad,2024,February,General Crime,29,18.6724,78.0941
+Telangana,Nizamabad,2024,March,General Crime,41,18.6724,78.0941
+Telangana,Nizamabad,2024,April,General Crime,40,18.6724,78.0941
+Telangana,Nizamabad,2024,May,General Crime,40,18.6724,78.0941
+Telangana,Nizamabad,2024,June,General Crime,50,18.6724,78.0941
+Telangana,Nizamabad,2024,July,General Crime,46,18.6724,78.0941
+Telangana,Nizamabad,2024,August,General Crime,41,18.6724,78.0941
+Telangana,Nizamabad,2024,September,General Crime,37,18.6724,78.0941
+Gujarat,Ahmedabad,2024,January,General Crime,25,23.0225,72.5714
+Gujarat,Ahmedabad,2024,February,General Crime,28,23.0225,72.5714
+Gujarat,Ahmedabad,2024,March,General Crime,37,23.0225,72.5714
+Gujarat,Ahmedabad,2024,April,General Crime,42,23.0225,72.5714
+Gujarat,Ahmedabad,2024,May,General Crime,43,23.0225,72.5714
+Gujarat,Ahmedabad,2024,June,General Crime,48,23.0225,72.5714
+Gujarat,Ahmedabad,2024,July,General Crime,41,23.0225,72.5714
+Gujarat,Ahmedabad,2024,August,General Crime,38,23.0225,72.5714
+Gujarat,Ahmedabad,2024,September,General Crime,38,23.0225,72.5714
+Gujarat,Surat,2024,January,General Crime,33,21.1702,72.8311
+Gujarat,Surat,2024,February,General Crime,31,21.1702,72.8311
+Gujarat,Surat,2024,March,General Crime,38,21.1702,72.8311
+Gujarat,Surat,2024,April,General Crime,38,21.1702,72.8311
+Gujarat,Surat,2024,May,General Crime,43,21.1702,72.8311
+Gujarat,Surat,2024,June,General Crime,53,21.1702,72.8311
+Gujarat,Surat,2024,July,General Crime,41,21.1702,72.8311
+Gujarat,Surat,2024,August,General Crime,40,21.1702,72.8311
+Gujarat,Surat,2024,September,General Crime,37,21.1702,72.8311
+Gujarat,Vadodara,2024,January,General Crime,25,22.3072,73.1812
+Gujarat,Vadodara,2024,February,General Crime,32,22.3072,73.1812
+Gujarat,Vadodara,2024,March,General Crime,30,22.3072,73.1812
+Gujarat,Vadodara,2024,April,General Crime,32,22.3072,73.1812
+Gujarat,Vadodara,2024,May,General Crime,43,22.3072,73.1812
+Gujarat,Vadodara,2024,June,General Crime,50,22.3072,73.1812
+Gujarat,Vadodara,2024,July,General Crime,40,22.3072,73.1812
+Gujarat,Vadodara,2024,August,General Crime,32,22.3072,73.1812
+Gujarat,Vadodara,2024,September,General Crime,35,22.3072,73.1812
+Kerala,Kochi,2024,January,General Crime,25,9.9312,76.2673
+Kerala,Kochi,2024,February,General Crime,28,9.9312,76.2673
+Kerala,Kochi,2024,March,General Crime,31,9.9312,76.2673
+Kerala,Kochi,2024,April,General Crime,41,9.9312,76.2673
+Kerala,Kochi,2024,May,General Crime,43,9.9312,76.2673
+Kerala,Kochi,2024,June,General Crime,54,9.9312,76.2673
+Kerala,Kochi,2024,July,General Crime,46,9.9312,76.2673
+Kerala,Kochi,2024,August,General Crime,34,9.9312,76.2673
+Kerala,Kochi,2024,September,General Crime,37,9.9312,76.2673
+Kerala,Thrissur,2024,January,General Crime,30,10.5276,76.2144
+Kerala,Thrissur,2024,February,General Crime,38,10.5276,76.2144
+Kerala,Thrissur,2024,March,General Crime,38,10.5276,76.2144
+Kerala,Thrissur,2024,April,General Crime,39,10.5276,76.2144
+Kerala,Thrissur,2024,May,General Crime,41,10.5276,76.2144
+Kerala,Thrissur,2024,June,General Crime,53,10.5276,76.2144
+Kerala,Thrissur,2024,July,General Crime,43,10.5276,76.2144
+Kerala,Thrissur,2024,August,General Crime,44,10.5276,76.2144
+Kerala,Thrissur,2024,September,General Crime,41,10.5276,76.2144
+Rajasthan,Jaipur,2024,January,General Crime,31,26.9124,75.7873
+Rajasthan,Jaipur,2024,February,General Crime,32,26.9124,75.7873
+Rajasthan,Jaipur,2024,March,General Crime,35,26.9124,75.7873
+Rajasthan,Jaipur,2024,April,General Crime,42,26.9124,75.7873
+Rajasthan,Jaipur,2024,May,General Crime,44,26.9124,75.7873
+Rajasthan,Jaipur,2024,June,General Crime,50,26.9124,75.7873
+Rajasthan,Jaipur,2024,July,General Crime,41,26.9124,75.7873
+Rajasthan,Jaipur,2024,August,General Crime,43,26.9124,75.7873
+Rajasthan,Jaipur,2024,September,General Crime,33,26.9124,75.7873
+Rajasthan,Udaipur,2024,January,General Crime,29,24.5854,73.7125
+Rajasthan,Udaipur,2024,February,General Crime,35,24.5854,73.7125
+Rajasthan,Udaipur,2024,March,General Crime,30,24.5854,73.7125
+Rajasthan,Udaipur,2024,April,General Crime,42,24.5854,73.7125
+Rajasthan,Udaipur,2024,May,General Crime,39,24.5854,73.7125
+Rajasthan,Udaipur,2024,June,General Crime,52,24.5854,73.7125
+Rajasthan,Udaipur,2024,July,General Crime,48,24.5854,73.7125
+Rajasthan,Udaipur,2024,August,General Crime,41,24.5854,73.7125
+Rajasthan,Udaipur,2024,September,General Crime,40,24.5854,73.7125
+Rajasthan,Jodhpur,2024,January,General Crime,31,26.2389,73.0243
+Rajasthan,Jodhpur,2024,February,General Crime,26,26.2389,73.0243
+Rajasthan,Jodhpur,2024,March,General Crime,42,26.2389,73.0243
+Rajasthan,Jodhpur,2024,April,General Crime,33,26.2389,73.0243
+Rajasthan,Jodhpur,2024,May,General Crime,40,26.2389,73.0243
+Rajasthan,Jodhpur,2024,June,General Crime,48,26.2389,73.0243
+Rajasthan,Jodhpur,2024,July,General Crime,42,26.2389,73.0243
+Rajasthan,Jodhpur,2024,August,General Crime,43,26.2389,73.0243
+Rajasthan,Jodhpur,2024,September,General Crime,34,26.2389,73.0243
+West Bengal,Kolkata,2024,January,General Crime,45,22.5726,88.3639
+West Bengal,Kolkata,2024,February,General Crime,46,22.5726,88.3639
+West Bengal,Kolkata,2024,March,General Crime,59,22.5726,88.3639
+West Bengal,Kolkata,2024,April,General Crime,60,22.5726,88.3639
+West Bengal,Kolkata,2024,May,General Crime,68,22.5726,88.3639
+West Bengal,Kolkata,2024,June,General Crime,63,22.5726,88.3639
+West Bengal,Kolkata,2024,July,General Crime,63,22.5726,88.3639
+West Bengal,Kolkata,2024,August,General Crime,54,22.5726,88.3639
+West Bengal,Kolkata,2024,September,General Crime,60,22.5726,88.3639
+West Bengal,Howrah,2024,January,General Crime,31,22.5958,88.2636
+West Bengal,Howrah,2024,February,General Crime,28,22.5958,88.2636
+West Bengal,Howrah,2024,March,General Crime,35,22.5958,88.2636
+West Bengal,Howrah,2024,April,General Crime,41,22.5958,88.2636
+West Bengal,Howrah,2024,May,General Crime,42,22.5958,88.2636
+West Bengal,Howrah,2024,June,General Crime,54,22.5958,88.2636
+West Bengal,Howrah,2024,July,General Crime,42,22.5958,88.2636
+West Bengal,Howrah,2024,August,General Crime,37,22.5958,88.2636
+West Bengal,Howrah,2024,September,General Crime,32,22.5958,88.2636
+West Bengal,Siliguri,2024,January,General Crime,25,26.7271,88.3953
+West Bengal,Siliguri,2024,February,General Crime,35,26.7271,88.3953
+West Bengal,Siliguri,2024,March,General Crime,33,26.7271,88.3953
+West Bengal,Siliguri,2024,April,General Crime,38,26.7271,88.3953
+West Bengal,Siliguri,2024,May,General Crime,39,26.7271,88.3953
+West Bengal,Siliguri,2024,June,General Crime,43,26.7271,88.3953
+West Bengal,Siliguri,2024,July,General Crime,49,26.7271,88.3953
+West Bengal,Siliguri,2024,August,General Crime,36,26.7271,88.3953
+West Bengal,Siliguri,2024,September,General Crime,37,26.7271,88.3953
